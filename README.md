@@ -1,4 +1,86 @@
-## Hi there 👋
+# Hey, I'm Tejas Thorat 👋
+
+### AI & Data Science Student | Aspiring Software Developer | Technology Enthusiast
+
+I am a first-year B.Tech student specializing in Artificial Intelligence and Data Science, passionate about exploring technology, building practical projects, and continuously learning new things.
+
+I enjoy experimenting with ideas, understanding how software works, and turning concepts into real-world applications.
+
+---
+
+## 🚀 About Me
+
+- 🎓 B.Tech Student – Artificial Intelligence & Data Science
+- 💻 Interested in Software Development and Web Development
+- 🤖 Exploring Artificial Intelligence and AI-powered technologies
+- 🌱 Always learning, experimenting, and improving
+- 🔭 Working on personal technology projects
+- 🤝 Open to learning, collaboration, and project opportunities
+- 🌍 Interested in remote collaboration and global tech communities
+
+---
+
+## 🛠️ Tech Stack
+
+**Programming Languages**
+
+- Python
+- JavaScript
+- HTML5
+- CSS3
+
+**Frameworks & Technologies**
+
+- Astro
+- Tailwind CSS
+- Git & GitHub
+
+**Areas of Interest**
+
+- Artificial Intelligence
+- Data Science
+- Software Development
+- Web Development
+
+---
+
+## 💡 Featured Project
+
+### AIMYPICK – AI Tools Discovery Platform
+
+An AI tools discovery platform designed to help users explore, compare, and discover AI tools for different tasks and needs.
+
+**Focus Areas:**
+- AI Tools Research & Categorization
+- Search & Recommendation Features
+- Web Development
+- User Experience
+- SEO & Website Optimization
+
+🌐 **Live Website:** https://aimypick.com
+
+---
+
+## 🎯 Current Learning Goals
+
+- Strengthening Python programming skills
+- Learning Data Science fundamentals
+- Exploring AI and Machine Learning
+- Improving Web Development skills
+- Building practical software projects
+- Understanding real-world development workflows
+
+---
+
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, students, technology enthusiasts, and people working on innovative ideas.
+
+I'm open to meaningful collaborations, learning opportunities, and project-based experiences.
+
+**Always Curious. Always Learning. Always Building.**
+
+
 
 <!--
 **tejthorat-dev/tejthorat-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
