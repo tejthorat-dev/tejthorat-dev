@@ -88,6 +88,26 @@ I'm interested in connecting with developers, students, technology enthusiasts, 
 I'm open to meaningful collaborations, learning opportunities, and project-based experiences.
 
 **Always Curious. Always Learning. Always Building.**
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tejasthorat0072-sketch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tejasthorat0072-sketch&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasthorat0072-sketch&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## 🐍 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejasthorat0072-sketch&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
 
 
 
