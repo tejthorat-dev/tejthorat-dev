@@ -55,18 +55,37 @@ I enjoy experimenting with ideas, understanding how software works, and turning 
 
 ## 💡 Featured Project
 
-### AIMYPICK – AI Tools Discovery Platform
+---
 
-An AI tools discovery platform designed to help users explore, compare, and discover AI tools for different tasks and needs.
+## 🚀 Featured Project
 
-**Focus Areas:**
-- AI Tools Research & Categorization
-- Search & Recommendation Features
-- Web Development
-- User Experience
-- SEO & Website Optimization
+### 🌐 AIMYPICK – AI Tools Discovery Platform
 
-🌐 **Live Website:** https://aimypick.com
+An AI tools discovery platform designed to help users explore, compare, and discover AI tools based on their needs.
+
+**Key Features & Development Areas:**
+- AI tools discovery and categorization.
+- Search and recommendation functionality.
+- AI tool comparison.
+- Pricing and free-tier information.
+- SEO-focused website architecture.
+- Responsive website development.
+
+**Tech Stack:**
+`Astro` `JavaScript` `HTML` `CSS` `Tailwind CSS`
+
+🔗 **Live Website:** [aimypick.com](https://aimypick.com)
+
+🔗 **GitHub:** [View Source Code](ADD_YOUR_AIMYPICK_GITHUB_REPOSITORY_URL_HERE)
+
+---
+
+### 💡 What I'm Building Next
+
+- Exploring AI-powered applications.
+- Improving my Python programming skills.
+- Learning Data Science and Machine Learning fundamentals.
+- Building practical software development projects.
 
 ---
 
