@@ -49,7 +49,7 @@ I enjoy experimenting with ideas, understanding how software works, and turning 
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://github.com/tejasthorat0072-sketch](https://github.com/tejasthorat0072-sketch)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/AIMYPICK-Visit%20Website-blue?style=for-the-badge](https://img.shields.io/badge/AIMYPICK-Visit%20Website-blue?style=for-the-badge)" />   \</a> \</p>
+\<p align="left">   \<a href="[https://github.com/tejthorat-dev](https://github.com/tejthorat-dev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/AIMYPICK-Visit%20Website-blue?style=for-the-badge](https://img.shields.io/badge/AIMYPICK-Visit%20Website-blue?style=for-the-badge)" />   \</a> \</p>
 
 ---
 
