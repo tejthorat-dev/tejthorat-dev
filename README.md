@@ -128,18 +128,28 @@ I'm open to meaningful collaborations, learning opportunities, and project-based
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejthorat-dev&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 ---
-
 ## 👀 Profile Visitors
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=tejthorat-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=tejasthorat0072-sketch\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=tejthorat-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=tejthorat-dev\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />
+\</p>
 
 ## 📬 Get In Touch
 
-\<p align="center">   \<a href="[https://github.com/tejthorat-dev](https://github.com/tejthorat-dev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge](https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/tejthorat-dev](https://github.com/tejthorat-dev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>
 
-\<p align="center">   \<i>Thanks for visiting my profile!\</i> \</p>
+&#x20; \<a href="[https://www.linkedin.com/in/tejas-thorat-0072t](https://www.linkedin.com/in/tejas-thorat-0072t)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>
 
-\<p align="center">   \<b>Always Curious. Always Learning. Always Building.\</b> \</p>
+&#x20; \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge](https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge)" alt="AIMYPICK Website" />   \</a> \</p>
+
+\<p align="center">
+&#x20; \<i>Thanks for visiting my profile!\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Always Curious. Always Learning. Always Building.\</b>
+\</p>
+
 
 
 <!--
