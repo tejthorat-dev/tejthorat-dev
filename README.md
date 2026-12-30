@@ -112,30 +112,30 @@ I'm open to meaningful collaborations, learning opportunities, and project-based
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tejasthorat0072-sketch&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tejasthorat0072-sketch&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=tejthorat-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tejthorat-dev&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasthorat0072-sketch&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejthorat-dev&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ## 🐍 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejasthorat0072-sketch&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejthorat-dev&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 ---
 
 ## 👀 Profile Visitors
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=tejasthorat0072-sketch&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=tejasthorat0072-sketch\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" /> \</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=tejthorat-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=tejasthorat0072-sketch\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" /> \</p>
 
 ## 📬 Get In Touch
 
-\<p align="center">   \<a href="[https://github.com/tejasthorat0072-sketch](https://github.com/tejasthorat0072-sketch)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge](https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/tejthorat-dev](https://github.com/tejthorat-dev)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge](https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge)" />   \</a> \</p>
 
 \<p align="center">   \<i>Thanks for visiting my profile!\</i> \</p>
 
