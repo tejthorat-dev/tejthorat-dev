@@ -41,6 +41,15 @@ I enjoy experimenting with ideas, understanding how software works, and turning 
 - Data Science
 - Software Development
 - Web Development
+## 🛠️ Languages & Technologies
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,html,css,js,astro,tailwind,git,github,vscode](https://skillicons.dev/icons?i=python,html,css,js,astro,tailwind,git,github,vscode)" />
+\</p>
+
+## 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://github.com/tejasthorat0072-sketch](https://github.com/tejasthorat0072-sketch)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/AIMYPICK-Visit%20Website-blue?style=for-the-badge](https://img.shields.io/badge/AIMYPICK-Visit%20Website-blue?style=for-the-badge)" />   \</a> \</p>
 
 ---
 
