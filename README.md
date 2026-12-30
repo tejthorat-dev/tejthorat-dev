@@ -127,7 +127,19 @@ I'm open to meaningful collaborations, learning opportunities, and project-based
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejasthorat0072-sketch&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
+---
 
+## 👀 Profile Visitors
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=tejasthorat0072-sketch&label=Profile%20Views&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=tejasthorat0072-sketch\&label=Profile%20Views\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" /> \</p>
+
+## 📬 Get In Touch
+
+\<p align="center">   \<a href="[https://github.com/tejasthorat0072-sketch](https://github.com/tejasthorat0072-sketch)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://aimypick.com](https://aimypick.com)">     \<img src="[https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge](https://img.shields.io/badge/Website-AIMYPICK-blue?style=for-the-badge)" />   \</a> \</p>
+
+\<p align="center">   \<i>Thanks for visiting my profile!\</i> \</p>
+
+\<p align="center">   \<b>Always Curious. Always Learning. Always Building.\</b> \</p>
 
 
 <!--
